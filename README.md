@@ -4,13 +4,17 @@
 
 ![Light流韵体中英文排版样张](docs/preview.png)
 
-**[下载字体与许可](https://github.com/llight24/Light-Liuyun/releases/download/v0.100/LightLiuyunTi-v0.100.zip)** · [浏览 84 页校样](docs/specimen.pdf) · [查询字符与区位](docs/characters.csv)
+**[下载字体与许可](https://github.com/llight24/Light-Liuyun/releases/download/v0.101/LightLiuyunTi-v0.101.zip)** · [浏览 84 页校样](docs/specimen.pdf) · [查询字符与区位](docs/characters.csv)
+
+## v0.101 修订
+
+修整「海」字上横与撇的交接、左侧接笔和右上横折，处理同类轮廓回折。共调整 1,186 个汉字，字符范围和字宽保持不变。校样统一使用「Light流韵体」。[上一版 v0.100](https://github.com/llight24/Light-Liuyun/releases/tag/v0.100)
 
 ## 使用
 
 解压后双击 LightLiuyunTi.ttf 安装，在设计软件中选择「Light流韵体」。字面已经收窄，建议保持 100% 水平缩放。小字号下细横可能变淡，请在实际输出尺寸下检查。
 
-v0.100 为试排版，共收录 7,551 个 Unicode 码位，覆盖 GB/T 2312 的 6,763 个汉字和 682 个非汉字字符，另含 95 个可打印 ASCII 字符及 11 个补充字符。
+v0.101 为试排版，共收录 7,551 个 Unicode 码位，覆盖 GB/T 2312 的 6,763 个汉字和 682 个非汉字字符，另含 95 个可打印 ASCII 字符及 11 个补充字符。
 
 ## 字形设计与修订
 
